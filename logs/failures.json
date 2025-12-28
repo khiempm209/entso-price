@@ -1,0 +1,14 @@
+{
+  "llm_attempt_1": {
+    "error": "'id'",
+    "response_excerpt": "```json\n[\n  {\n    \"ind\": 1,\n    \"type\": \"missingness\",\n    \"columns\": [\"station_installation_load\"],"
+  },
+  "llm_attempt_2": {
+    "error": "object of type 'NoneType' has no len()",
+    "response_excerpt": "[\n  {\n    \"id\": 1,\n    \"type\": \"unique\",\n    \"columns\": [\"name\", \"email\"],\n    \"params\": {},\n    \"se"
+  },
+  "llm_attempt_3": {
+    "error": "object of type 'NoneType' has no len()",
+    "response_excerpt": "[\n  {\n    \"id\": 1,\n    \"type\": \"unique\",\n    \"columns\": [\"name\", \"email\"],\n    \"params\": {},\n    \"se"
+  }
+}

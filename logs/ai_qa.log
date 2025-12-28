@@ -1,0 +1,209 @@
+2025-12-27 22:25:48,730 INFO AI-QA pipeline started
+2025-12-27 22:25:51,604 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:25:51,618 INFO LLM call logged
+2025-12-27 22:25:51,618 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 39, in call_llm_generate_rules
+    rules_raw = safe_json_loads(response_text)
+  File "/tmp/ipykernel_7347/2802741816.py", line 4, in safe_json_loads
+    return json.loads(s)
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-12-27 22:25:53,193 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:25:53,200 INFO LLM call logged
+2025-12-27 22:25:53,201 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 44, in call_llm_generate_rules
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/tmp/ipykernel_7347/2971570049.py", line 44, in <listcomp>
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 2 validation errors for RuleModel
+id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+type
+  Input should be 'missingness', 'range', 'duplicate_timestamp', 'dst_shift_check', 'outlier_iqr', 'outlier_zscore' or 'correlation' [type=literal_error, input_value='unique', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/literal_error
+2025-12-27 22:25:54,569 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:25:54,573 INFO LLM call logged
+2025-12-27 22:25:54,573 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 44, in call_llm_generate_rules
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/tmp/ipykernel_7347/2971570049.py", line 44, in <listcomp>
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 2 validation errors for RuleModel
+id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+type
+  Input should be 'missingness', 'range', 'duplicate_timestamp', 'dst_shift_check', 'outlier_iqr', 'outlier_zscore' or 'correlation' [type=literal_error, input_value='unique', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/literal_error
+2025-12-27 22:25:55,586 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:25:55,605 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:27:06,012 INFO AI-QA pipeline started
+2025-12-27 22:27:08,423 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:27:08,429 INFO LLM call logged
+2025-12-27 22:27:08,430 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 39, in call_llm_generate_rules
+    rules_raw = safe_json_loads(response_text)
+  File "/tmp/ipykernel_7347/3402157082.py", line 10, in safe_json_loads
+    raise
+RuntimeError: No active exception to reraise
+2025-12-27 22:27:09,787 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:27:09,793 INFO LLM call logged
+2025-12-27 22:27:09,794 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 39, in call_llm_generate_rules
+    rules_raw = safe_json_loads(response_text)
+  File "/tmp/ipykernel_7347/3402157082.py", line 10, in safe_json_loads
+    raise
+RuntimeError: No active exception to reraise
+2025-12-27 22:27:11,160 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:27:11,165 INFO LLM call logged
+2025-12-27 22:27:11,166 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 39, in call_llm_generate_rules
+    rules_raw = safe_json_loads(response_text)
+  File "/tmp/ipykernel_7347/3402157082.py", line 10, in safe_json_loads
+    raise
+RuntimeError: No active exception to reraise
+2025-12-27 22:27:12,176 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:27:12,192 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:28:02,149 INFO AI-QA pipeline started
+2025-12-27 22:28:04,240 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:28:04,245 INFO LLM call logged
+2025-12-27 22:28:04,245 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 42, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:28:05,597 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:28:05,601 INFO LLM call logged
+2025-12-27 22:28:05,602 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 42, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:28:06,957 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:28:06,961 INFO LLM call logged
+2025-12-27 22:28:06,961 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2971570049.py", line 42, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:28:07,973 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:28:07,988 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:30:29,368 INFO AI-QA pipeline started
+2025-12-27 22:30:32,154 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:30:32,159 INFO LLM call logged
+2025-12-27 22:30:32,160 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 43, in call_llm_generate_rules
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/tmp/ipykernel_7347/2328586240.py", line 43, in <listcomp>
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for RuleModel
+id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-12-27 22:30:33,725 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:30:33,730 INFO LLM call logged
+2025-12-27 22:30:33,730 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 41, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:30:35,089 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:30:35,093 INFO LLM call logged
+2025-12-27 22:30:35,094 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 41, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:30:36,104 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:30:36,119 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:33:17,758 INFO AI-QA pipeline started
+2025-12-27 22:33:20,690 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:33:20,693 INFO LLM call logged
+2025-12-27 22:33:20,694 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 43, in call_llm_generate_rules
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/tmp/ipykernel_7347/2328586240.py", line 43, in <listcomp>
+    rules = [RuleModel(**r).dict() for r in rules_raw]
+  File "/home/khiempm/anaconda/envs/entso/lib/python3.10/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for RuleModel
+id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-12-27 22:33:22,065 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:33:22,068 INFO LLM call logged
+2025-12-27 22:33:22,069 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 41, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:33:22,807 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:33:22,811 INFO LLM call logged
+2025-12-27 22:33:22,811 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/2328586240.py", line 41, in call_llm_generate_rules
+    raise ValueError("LLM did not return a JSON list")
+ValueError: LLM did not return a JSON list
+2025-12-27 22:33:23,818 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:33:23,831 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:35:10,004 INFO AI-QA pipeline started
+2025-12-27 22:35:12,452 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:35:12,457 INFO LLM call logged
+2025-12-27 22:35:12,458 ERROR LLM generation failed on attempt 1
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/3118989006.py", line 40, in call_llm_generate_rules
+    rules_raw[i]['id'] = str(rules_raw[i]['id'])
+KeyError: 'id'
+2025-12-27 22:35:13,826 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:35:13,831 INFO LLM call logged
+2025-12-27 22:35:13,831 ERROR LLM generation failed on attempt 2
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/3118989006.py", line 39, in call_llm_generate_rules
+    for i in range(len(rules_raw)):
+TypeError: object of type 'NoneType' has no len()
+2025-12-27 22:35:15,201 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:35:15,205 INFO LLM call logged
+2025-12-27 22:35:15,206 ERROR LLM generation failed on attempt 3
+Traceback (most recent call last):
+  File "/tmp/ipykernel_7347/3118989006.py", line 39, in call_llm_generate_rules
+    for i in range(len(rules_raw)):
+TypeError: object of type 'NoneType' has no len()
+2025-12-27 22:35:16,215 ERROR LLM failed after retries; using fallback default rules
+2025-12-27 22:35:16,229 INFO AI-QA pipeline finished. Summary: {'total_rules': 2, 'errors': 2, 'warnings': 0}
+2025-12-27 22:35:45,791 INFO AI-QA pipeline started
+2025-12-27 22:35:48,333 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:35:48,338 INFO LLM call logged
+2025-12-27 22:35:48,339 INFO LLM returned 20 rules
+2025-12-27 22:36:01,575 INFO AI-QA pipeline started
+2025-12-27 22:36:03,425 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:36:03,430 INFO LLM call logged
+2025-12-27 22:36:03,431 INFO LLM returned 20 rules
+2025-12-27 22:39:50,169 INFO AI-QA pipeline started
+2025-12-27 22:39:53,301 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:39:53,305 INFO LLM call logged
+2025-12-27 22:39:53,306 INFO LLM returned 20 rules
+2025-12-27 22:43:42,368 INFO AI-QA pipeline started
+2025-12-27 22:43:44,783 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 22:43:44,788 INFO LLM call logged
+2025-12-27 22:43:44,789 INFO LLM returned 20 rules
+2025-12-27 22:43:44,852 INFO AI-QA pipeline finished. Summary: {'total_rules': 20, 'errors': 0, 'warnings': 0}

@@ -1,0 +1,16 @@
+pandas
+numpy
+dotenv
+huggingface_hub
+matplotlib
+seaborn
+scipy
+statsmodels
+xgboost
+prophet
+tqdm
+langchain_groq
+langchain
+pydantic
+scikit-learn
+xgboost

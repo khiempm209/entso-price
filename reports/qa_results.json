@@ -1,0 +1,467 @@
+{
+  "summary": {
+    "total_rules": 20,
+    "errors": 0,
+    "warnings": 0
+  },
+  "rules": [
+    {
+      "id": "1",
+      "type": "missingness",
+      "severity": "low",
+      "pass": "False",
+      "value": 0.1597222222222222,
+      "per_column": {
+        "station_installation_load": 0.1597222222222222
+      }
+    },
+    {
+      "id": "2",
+      "type": "range",
+      "severity": "medium",
+      "pass": false,
+      "n_bad": 9048,
+      "sample": [
+        {
+          "timestamp": "2024-01-02 12:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 102.5,
+          "mv_feeder_load": 22.878333333333327,
+          "solar_park_load": -0.1197345266166693,
+          "station_installation_load": NaN,
+          "transformer_load": 47.99916666666665,
+          "wind_park_load": -1.5799494780829717,
+          "temperature_2m": 10.730578,
+          "relative_humidity_2m": 92.79985,
+          "wind_speed_10m": 19.481417,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 4.156047
+        },
+        {
+          "timestamp": "2024-01-02 12:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 102.5,
+          "mv_feeder_load": 22.878333333333327,
+          "solar_park_load": -0.1197345266166693,
+          "station_installation_load": NaN,
+          "transformer_load": 47.99916666666665,
+          "wind_park_load": -1.5799494780829717,
+          "temperature_2m": 10.730578,
+          "relative_humidity_2m": 92.79985,
+          "wind_speed_10m": 19.481417,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 4.156047
+        },
+        {
+          "timestamp": "2024-01-02 12:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 102.5,
+          "mv_feeder_load": 22.878333333333327,
+          "solar_park_load": -0.1197345266166693,
+          "station_installation_load": NaN,
+          "transformer_load": 47.99916666666665,
+          "wind_park_load": -1.5799494780829717,
+          "temperature_2m": 10.730578,
+          "relative_humidity_2m": 92.79985,
+          "wind_speed_10m": 19.481417,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 4.156047
+        },
+        {
+          "timestamp": "2024-01-02 12:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 102.5,
+          "mv_feeder_load": 22.878333333333327,
+          "solar_park_load": -0.1197345266166693,
+          "station_installation_load": NaN,
+          "transformer_load": 47.99916666666665,
+          "wind_park_load": -1.5799494780829717,
+          "temperature_2m": 10.730578,
+          "relative_humidity_2m": 92.79985,
+          "wind_speed_10m": 19.481417,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 4.156047
+        },
+        {
+          "timestamp": "2024-01-02 13:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 110.6,
+          "mv_feeder_load": 22.809166666666666,
+          "solar_park_load": -0.0844988313966396,
+          "station_installation_load": NaN,
+          "transformer_load": 32.263333333333335,
+          "wind_park_load": -1.9274583780418,
+          "temperature_2m": 10.329669,
+          "relative_humidity_2m": 93.74401,
+          "wind_speed_10m": 18.846811,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "type": "range",
+      "severity": "medium",
+      "pass": false,
+      "n_bad": 3696,
+      "sample": [
+        {
+          "timestamp": "2024-03-01 11:00:00+00:00",
+          "available_at": "2024-02-29 12:00:00+00:00",
+          "EPEX_NL": 47.55,
+          "mv_feeder_load": -0.33583333333333354,
+          "solar_park_load": -2.059260255217916,
+          "station_installation_load": -8251666.666666667,
+          "transformer_load": -17.239166666666673,
+          "wind_park_load": -2.7938128157033284,
+          "temperature_2m": 8.6252365,
+          "relative_humidity_2m": 68.75333,
+          "wind_speed_10m": 26.62864,
+          "cloud_cover": 59.525,
+          "direct_normal_irradiance": 345.9915
+        },
+        {
+          "timestamp": "2024-03-01 11:00:00+00:00",
+          "available_at": "2024-02-29 12:00:00+00:00",
+          "EPEX_NL": 47.55,
+          "mv_feeder_load": -0.33583333333333354,
+          "solar_park_load": -2.059260255217916,
+          "station_installation_load": -8251666.666666667,
+          "transformer_load": -17.239166666666673,
+          "wind_park_load": -2.7938128157033284,
+          "temperature_2m": 8.6252365,
+          "relative_humidity_2m": 68.75333,
+          "wind_speed_10m": 26.62864,
+          "cloud_cover": 59.525,
+          "direct_normal_irradiance": 345.9915
+        },
+        {
+          "timestamp": "2024-03-01 11:00:00+00:00",
+          "available_at": "2024-02-29 12:00:00+00:00",
+          "EPEX_NL": 47.55,
+          "mv_feeder_load": -0.33583333333333354,
+          "solar_park_load": -2.059260255217916,
+          "station_installation_load": -8251666.666666667,
+          "transformer_load": -17.239166666666673,
+          "wind_park_load": -2.7938128157033284,
+          "temperature_2m": 8.6252365,
+          "relative_humidity_2m": 68.75333,
+          "wind_speed_10m": 26.62864,
+          "cloud_cover": 59.525,
+          "direct_normal_irradiance": 345.9915
+        },
+        {
+          "timestamp": "2024-03-01 11:00:00+00:00",
+          "available_at": "2024-02-29 12:00:00+00:00",
+          "EPEX_NL": 47.55,
+          "mv_feeder_load": -0.33583333333333354,
+          "solar_park_load": -2.059260255217916,
+          "station_installation_load": -8251666.666666667,
+          "transformer_load": -17.239166666666673,
+          "wind_park_load": -2.7938128157033284,
+          "temperature_2m": 8.6252365,
+          "relative_humidity_2m": 68.75333,
+          "wind_speed_10m": 26.62864,
+          "cloud_cover": 59.525,
+          "direct_normal_irradiance": 345.9915
+        },
+        {
+          "timestamp": "2024-03-02 10:00:00+00:00",
+          "available_at": "2024-03-01 12:00:00+00:00",
+          "EPEX_NL": 53.8,
+          "mv_feeder_load": -3.59,
+          "solar_park_load": -1.867431984006913,
+          "station_installation_load": 16144166.666666668,
+          "transformer_load": -29.75583333333334,
+          "wind_park_load": -2.126751638071145,
+          "temperature_2m": 9.2983055,
+          "relative_humidity_2m": 69.3698,
+          "wind_speed_10m": 20.916142,
+          "cloud_cover": 41.01818,
+          "direct_normal_irradiance": 766.88965
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "5",
+      "type": "range",
+      "severity": "medium",
+      "pass": false,
+      "n_bad": 15004,
+      "sample": [
+        {
+          "timestamp": "2024-01-02 00:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 19.6,
+          "mv_feeder_load": 12.151666666666666,
+          "solar_park_load": 0.0010952902519167,
+          "station_installation_load": NaN,
+          "transformer_load": -6.5074999999999985,
+          "wind_park_load": -1.9689688172368487,
+          "temperature_2m": 6.4117136,
+          "relative_humidity_2m": 90.94101,
+          "wind_speed_10m": 22.999994,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        },
+        {
+          "timestamp": "2024-01-02 00:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 19.6,
+          "mv_feeder_load": 12.151666666666666,
+          "solar_park_load": 0.0010952902519167,
+          "station_installation_load": NaN,
+          "transformer_load": -6.5074999999999985,
+          "wind_park_load": -1.9689688172368487,
+          "temperature_2m": 6.4117136,
+          "relative_humidity_2m": 90.94101,
+          "wind_speed_10m": 22.999994,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        },
+        {
+          "timestamp": "2024-01-02 00:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 19.6,
+          "mv_feeder_load": 12.151666666666666,
+          "solar_park_load": 0.0010952902519167,
+          "station_installation_load": NaN,
+          "transformer_load": -6.5074999999999985,
+          "wind_park_load": -1.9689688172368487,
+          "temperature_2m": 6.4117136,
+          "relative_humidity_2m": 90.94101,
+          "wind_speed_10m": 22.999994,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        },
+        {
+          "timestamp": "2024-01-02 00:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 19.6,
+          "mv_feeder_load": 12.151666666666666,
+          "solar_park_load": 0.0010952902519167,
+          "station_installation_load": NaN,
+          "transformer_load": -6.5074999999999985,
+          "wind_park_load": -1.9689688172368487,
+          "temperature_2m": 6.4117136,
+          "relative_humidity_2m": 90.94101,
+          "wind_speed_10m": 22.999994,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        },
+        {
+          "timestamp": "2024-01-02 01:00:00+00:00",
+          "available_at": "2024-01-01 12:00:00+00:00",
+          "EPEX_NL": 27.33,
+          "mv_feeder_load": 11.3225,
+          "solar_park_load": 0.0012200407509186,
+          "station_installation_load": NaN,
+          "transformer_load": -6.789166666666666,
+          "wind_park_load": -2.402412866635713,
+          "temperature_2m": 6.7302375,
+          "relative_humidity_2m": 90.86482,
+          "wind_speed_10m": 26.187298,
+          "cloud_cover": 100.0,
+          "direct_normal_irradiance": 0.0
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "7",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "8",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "9",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "10",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "11",
+      "type": "range",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 0,
+      "sample": []
+    },
+    {
+      "id": "12",
+      "type": "duplicate_timestamp",
+      "severity": "high",
+      "pass": "False",
+      "n_duplicates": 26352
+    },
+    {
+      "id": "13",
+      "type": "dst_shift_check",
+      "severity": "low",
+      "pass": false,
+      "n_abnormal_days": 366
+    },
+    {
+      "id": "14",
+      "type": "outlier_iqr",
+      "severity": "medium",
+      "pass": true,
+      "fraction": 0.04599271402550091,
+      "sample": [
+        {
+          "timestamp": "2024-03-08 11:00:00+00:00",
+          "available_at": "2024-03-07 12:00:00+00:00",
+          "EPEX_NL": -20.0,
+          "mv_feeder_load": -4.706666666666667,
+          "solar_park_load": -3.3688388586708604,
+          "station_installation_load": 44798333.33333333,
+          "transformer_load": -42.467499999999994,
+          "wind_park_load": -2.0507372620309425,
+          "temperature_2m": 7.070918,
+          "relative_humidity_2m": 63.756924,
+          "wind_speed_10m": 22.855669,
+          "cloud_cover": 0.6068182,
+          "direct_normal_irradiance": 845.2583
+        },
+        {
+          "timestamp": "2024-03-08 11:00:00+00:00",
+          "available_at": "2024-03-07 12:00:00+00:00",
+          "EPEX_NL": -20.0,
+          "mv_feeder_load": -4.706666666666667,
+          "solar_park_load": -3.3688388586708604,
+          "station_installation_load": 44798333.33333333,
+          "transformer_load": -42.467499999999994,
+          "wind_park_load": -2.0507372620309425,
+          "temperature_2m": 7.070918,
+          "relative_humidity_2m": 63.756924,
+          "wind_speed_10m": 22.855669,
+          "cloud_cover": 0.6068182,
+          "direct_normal_irradiance": 845.2583
+        },
+        {
+          "timestamp": "2024-03-08 11:00:00+00:00",
+          "available_at": "2024-03-07 12:00:00+00:00",
+          "EPEX_NL": -20.0,
+          "mv_feeder_load": -4.706666666666667,
+          "solar_park_load": -3.3688388586708604,
+          "station_installation_load": 44798333.33333333,
+          "transformer_load": -42.467499999999994,
+          "wind_park_load": -2.0507372620309425,
+          "temperature_2m": 7.070918,
+          "relative_humidity_2m": 63.756924,
+          "wind_speed_10m": 22.855669,
+          "cloud_cover": 0.6068182,
+          "direct_normal_irradiance": 845.2583
+        },
+        {
+          "timestamp": "2024-03-08 11:00:00+00:00",
+          "available_at": "2024-03-07 12:00:00+00:00",
+          "EPEX_NL": -20.0,
+          "mv_feeder_load": -4.706666666666667,
+          "solar_park_load": -3.3688388586708604,
+          "station_installation_load": 44798333.33333333,
+          "transformer_load": -42.467499999999994,
+          "wind_park_load": -2.0507372620309425,
+          "temperature_2m": 7.070918,
+          "relative_humidity_2m": 63.756924,
+          "wind_speed_10m": 22.855669,
+          "cloud_cover": 0.6068182,
+          "direct_normal_irradiance": 845.2583
+        },
+        {
+          "timestamp": "2024-03-08 12:00:00+00:00",
+          "available_at": "2024-03-07 12:00:00+00:00",
+          "EPEX_NL": -25.0,
+          "mv_feeder_load": -5.861666666666667,
+          "solar_park_load": -2.8762553293579374,
+          "station_installation_load": 54088333.33333333,
+          "transformer_load": -47.06916666666665,
+          "wind_park_load": -2.589835387248664,
+          "temperature_2m": 8.233532,
+          "relative_humidity_2m": 61.13617,
+          "wind_speed_10m": 24.348646,
+          "cloud_cover": 1.475,
+          "direct_normal_irradiance": 856.59125
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "type": "outlier_zscore",
+      "severity": "medium",
+      "pass": true,
+      "n_bad": 348
+    },
+    {
+      "id": "16",
+      "type": "correlation",
+      "severity": "low",
+      "pass": true,
+      "corr": 0.5853268335021964
+    },
+    {
+      "id": "17",
+      "type": "correlation",
+      "severity": "low",
+      "pass": true,
+      "corr": 0.43351095937237316
+    },
+    {
+      "id": "18",
+      "type": "correlation",
+      "severity": "low",
+      "pass": true,
+      "corr": 0.3395854291917715
+    },
+    {
+      "id": "19",
+      "type": "correlation",
+      "severity": "low",
+      "pass": true,
+      "corr": -0.3936315330302823
+    },
+    {
+      "id": "20",
+      "type": "correlation",
+      "severity": "low",
+      "pass": true,
+      "corr": 0.1642041619049912
+    }
+  ]
+}
